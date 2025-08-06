@@ -1,0 +1,20 @@
+<Treningi>
+  <Mecz>
+    <id_meczu>2003</id_meczu>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+    <data>2024-03-04</data>
+    <przeciwnik>Milwaukee Bucks</przeciwnik>
+    <wynik>127:133</wynik>
+    <trener_id_trenera>3</trener_id_trenera>
+    <statystyki_id_statystyki>196</statystyki_id_statystyki>
+  </Mecz>
+    <Mecz>
+    <id_meczu>2004</id_meczu>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+    <data>2024-06-24</data>
+    <przeciwnik>Milwaukee Bucks</przeciwnik>
+    <wynik>127:133</wynik>
+    <trener_id_trenera>3</trener_id_trenera>
+    <statystyki_id_statystyki>193</statystyki_id_statystyki>
+  </Mecz>
+</Treningi>

@@ -1,0 +1,22 @@
+<Hale>
+  <Hala_sportowa>
+    <id_hali>1</id_hali>
+    <lokalizacja>USA_Waszyngton_334_1st_Avenue_North</lokalizacja>
+  </Hala_sportowa>
+  <Hala_sportowa>
+    <id_hali>2</id_hali>
+    <lokalizacja>USA_Waszyngton_300_W_Harrison_St</lokalizacja>
+  </Hala_sportowa>
+  <Hala_sportowa>
+    <id_hali>3</id_hali>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+  </Hala_sportowa>
+  <Hala_sportowa>
+    <id_hali>4</id_hali>
+    <lokalizacja>USA_Waszyngton_2901_3rd_Ave</lokalizacja>
+  </Hala_sportowa>
+  <Hala_sportowa>
+    <id_hali>5</id_hali>
+    <lokalizacja>USA_Waszyngton_334_211_Dexter_Ave_N</lokalizacja>
+  </Hala_sportowa>
+</Hale>

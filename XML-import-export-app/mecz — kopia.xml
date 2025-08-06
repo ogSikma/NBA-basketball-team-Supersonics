@@ -1,0 +1,29 @@
+<Mecze>
+  <Mecz>
+    <id_meczu>2001</id_meczu>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+    <data>2025-06-24</data>
+    <przeciwnik>Dallas Mavericks</przeciwnik>
+    <wynik>88:105</wynik>
+    <trener_id_trenera>2</trener_id_trenera>
+	<statystyki_id_statystyki>1</statystyki_id_statystyki>
+  </Mecz>
+  <Mecz>
+    <id_meczu>2002</id_meczu>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+    <data>2024-04-19</data>
+    <przeciwnik>Milwaukee Bucks</przeciwnik>
+    <wynik>127:133</wynik>
+    <trener_id_trenera>3</trener_id_trenera>
+	<statystyki_id_statystyki>1</statystyki_id_statystyki>
+  </Mecz>
+  <Mecz>
+    <id_meczu>2003</id_meczu>
+    <lokalizacja>USA_Waszyngton_300_W_Harrison_St</lokalizacja>
+    <data>2024-07-29</data>
+    <przeciwnik>San Antonio Spurs</przeciwnik>
+    <wynik>134:87</wynik>
+    <trener_id_trenera>4</trener_id_trenera>
+	<statystyki_id_statystyki>1</statystyki_id_statystyki>
+  </Mecz>
+</Mecze>

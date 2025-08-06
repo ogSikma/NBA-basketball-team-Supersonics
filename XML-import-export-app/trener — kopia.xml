@@ -1,0 +1,26 @@
+<Trenerzy>
+  <Trener>
+    <id_trenera>5</id_trenera>
+    <imię>Charles</imię>
+    <nazwisko>Sengun</nazwisko>
+    <wiek>69</wiek>
+    <lata_kariery>23</lata_kariery>
+    <pensja>8477470</pensja>
+  </Trener>
+  <Trener>
+    <id_trenera>6</id_trenera>
+    <imię>Mike</imię>
+    <nazwisko>Sikma</nazwisko>
+    <wiek>74</wiek>
+    <lata_kariery>14</lata_kariery>
+    <pensja>6309347</pensja>
+  </Trener>
+  <Trener>
+    <id_trenera>7</id_trenera>
+    <imię>Julis</imię>
+    <nazwisko>Love</nazwisko>
+    <wiek>51</wiek>
+    <lata_kariery>23</lata_kariery>
+    <pensja>5012397</pensja>
+  </Trener>
+</Trenerzy>

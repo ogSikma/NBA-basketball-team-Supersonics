@@ -1,0 +1,30 @@
+<Testy>
+  <His_testow_sprawn>
+    <id_testu>3001</id_testu>
+    <typ>wytrzymałościowy</typ>
+    <data>2024-10-22</data>
+    <ocena>B</ocena>
+    <zawodnik_id_zawodnika>1192</zawodnik_id_zawodnika>
+  </His_testow_sprawn>
+  <His_testow_sprawn>
+    <id_testu>3002</id_testu>
+    <typ>siłowy</typ>
+    <data>2023-11-12</data>
+    <ocena>C</ocena>
+    <zawodnik_id_zawodnika>2875</zawodnik_id_zawodnika>
+  </His_testow_sprawn>
+  <His_testow_sprawn>
+    <id_testu>3003</id_testu>
+    <typ>siłowy</typ>
+    <data>2025-03-14</data>
+    <ocena>D+</ocena>
+    <zawodnik_id_zawodnika>1181</zawodnik_id_zawodnika>
+  </His_testow_sprawn>
+  <His_testow_sprawn>
+    <id_testu>3004</id_testu>
+    <typ>kondycyjny</typ>
+    <data>2024-05-07</data>
+    <ocena>D</ocena>
+    <zawodnik_id_zawodnika>1219</zawodnik_id_zawodnika>
+  </His_testow_sprawn>
+</Testy>

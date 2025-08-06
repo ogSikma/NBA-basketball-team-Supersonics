@@ -1,0 +1,26 @@
+<Treningi>
+  <Trening>
+    <id_treningu>3001</id_treningu>
+    <typ>kondycyjny</typ>
+    <data>2023-11-26</data>
+    <hala_sportowa_id_hali>1</hala_sportowa_id_hali>
+  </Trening>
+  <Trening>
+    <id_treningu>3002</id_treningu>
+    <typ>psychiki</typ>
+    <data>2026-08-24</data>
+    <hala_sportowa_id_hali>2</hala_sportowa_id_hali>
+  </Trening>
+  <Trening>
+    <id_treningu>3003</id_treningu>
+    <typ>siłowy</typ>
+    <data>2023-04-12</data>
+    <hala_sportowa_id_hali>1</hala_sportowa_id_hali>
+  </Trening>
+  <Trening>
+    <id_treningu>3004</id_treningu>
+    <typ>szybkościowy</typ>
+    <data>2024-01-19</data>
+    <hala_sportowa_id_hali>1</hala_sportowa_id_hali>
+  </Trening>
+</Treningi>

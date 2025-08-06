@@ -1,0 +1,34 @@
+<Szkoleniowcy>
+  <Szkoleniowiec>
+    <id_szkoleniowca>3005</id_szkoleniowca>
+    <imię>Andre</imię>
+    <nazwisko>Love</nazwisko>
+    <wiek>50</wiek>
+    <pensja>216455</pensja>
+    <dzial_id_działu>1</dzial_id_działu>
+  </Szkoleniowiec>
+  <Szkoleniowiec>
+    <id_szkoleniowca>3006</id_szkoleniowca>
+    <imię>Kobe</imię>
+    <nazwisko>Sikma</nazwisko>
+    <wiek>46</wiek>
+    <pensja>221943</pensja>
+    <dzial_id_działu>5</dzial_id_działu>
+  </Szkoleniowiec>
+  <Szkoleniowiec>
+    <id_szkoleniowca>3007</id_szkoleniowca>
+    <imię>Anthony</imię>
+    <nazwisko>Harden</nazwisko>
+    <wiek>41</wiek>
+    <pensja>198324</pensja>
+    <dzial_id_działu>6</dzial_id_działu>
+  </Szkoleniowiec>
+  <Szkoleniowiec>
+    <id_szkoleniowca>3008</id_szkoleniowca>
+    <imię>Stephen</imię>
+    <nazwisko>Sikma</nazwisko>
+    <wiek>60</wiek>
+    <pensja>246663</pensja>
+    <dzial_id_działu>7</dzial_id_działu>
+  </Szkoleniowiec>
+</Szkoleniowcy>

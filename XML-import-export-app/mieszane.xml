@@ -1,0 +1,28 @@
+<Treningi>
+  <Trening>
+    <id_treningu>3001</id_treningu>
+    <typ>kondycyjny</typ>
+    <data>2023-11-26</data>
+    <hala_sportowa_id_hali>1</hala_sportowa_id_hali>
+  </Trening>
+  <His_testow_sprawn>
+    <id_testu>3005</id_testu>
+    <typ>siłowy</typ>
+    <data>2025-03-14</data>
+    <ocena>D+</ocena>
+    <zawodnik_id_zawodnika>1181</zawodnik_id_zawodnika>
+  </His_testow_sprawn>
+  <Mecz>
+    <id_meczu>2001</id_meczu>
+    <lokalizacja>USA_Waszyngton_112_Roy_St</lokalizacja>
+    <data>2024-06-19</data>
+    <przeciwnik>Milwaukee Bucks</przeciwnik>
+    <wynik>127:133</wynik>
+    <trener_id_trenera>3</trener_id_trenera>
+    <statystyki_id_statystyki>194</statystyki_id_statystyki>
+  </Mecz>
+  <Hala_sportowa>
+    <id_hali>10</id_hali>
+    <lokalizacja>USA_Waszyngton_2901_3rd_Ave</lokalizacja>
+  </Hala_sportowa>
+</Treningi>

@@ -1,0 +1,20 @@
+<Agenci>
+  <Agent>
+    <id_agenta>101</id_agenta>
+    <imię>Chris</imię>
+    <nazwisko>Love</nazwisko>
+    <pensja>46457</pensja>
+  </Agent>
+  <Agent>
+    <id_agenta>102</id_agenta>
+    <imię>Chris</imię>
+    <nazwisko>Hubbard</nazwisko>
+    <pensja>74485</pensja>
+  </Agent>
+  <Agent>
+    <id_agenta>103</id_agenta>
+    <imię>Josh</imię>
+    <nazwisko>Hayes</nazwisko>
+    <pensja>35663</pensja>
+  </Agent>
+</Agenci>

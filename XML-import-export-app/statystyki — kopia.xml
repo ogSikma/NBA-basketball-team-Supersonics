@@ -1,0 +1,29 @@
+<Statystyki>
+  <Statystyki>
+    <id_statystyki>2001</id_statystyki>
+    <punkty>97</punkty>
+    <asysty>24</asysty>
+    <zbiórki>48</zbiórki>
+    <bloki>8</bloki>
+    <przechwyty>7</przechwyty>
+    <mecz_id_meczu>514</mecz_id_meczu>
+  </Statystyki>
+  <Statystyki>
+    <id_statystyki>2002</id_statystyki>
+    <punkty>83</punkty>
+    <asysty>19</asysty>
+    <zbiórki>34</zbiórki>
+    <bloki>7</bloki>
+    <przechwyty>10</przechwyty>
+    <mecz_id_meczu>515</mecz_id_meczu>
+  </Statystyki>
+  <Statystyki>
+    <id_statystyki>2003</id_statystyki>
+    <punkty>103</punkty>
+    <asysty>21</asysty>
+    <zbiórki>35</zbiórki>
+    <bloki>4</bloki>
+    <przechwyty>6</przechwyty>
+    <mecz_id_meczu>516</mecz_id_meczu>
+  </Statystyki>
+</Statystyki>

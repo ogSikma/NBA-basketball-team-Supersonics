@@ -1,0 +1,34 @@
+<Dzialy>
+  <Dzial>
+    <id_działu>1</id_działu>
+    <specjalizacja>zwinność</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>2</id_działu>
+    <specjalizacja>szybkość</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>3</id_działu>
+    <specjalizacja>kondycja</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>4</id_działu>
+    <specjalizacja>wytrzymalość</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>5</id_działu>
+    <specjalizacja>siła</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>6</id_działu>
+    <specjalizacja>rzut</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>7</id_działu>
+    <specjalizacja>psychika</specjalizacja>
+  </Dzial>
+  <Dzial>
+    <id_działu>8</id_działu>
+    <specjalizacja>refleks</specjalizacja>
+  </Dzial>
+</Dzialy>

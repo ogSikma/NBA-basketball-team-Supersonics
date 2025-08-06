@@ -1,0 +1,22 @@
+<Colleges>
+  <College>
+    <id_college>101</id_college>
+    <stan>Michigan</stan>
+    <miejscowość>Tempe</miejscowość>
+  </College>
+  <College>
+    <id_college>102</id_college>
+    <stan>Mississippi</stan>
+    <miejscowość>East Lansing</miejscowość>
+  </College>
+  <College>
+    <id_college>103</id_college>
+    <stan>Mississippi</stan>
+    <miejscowość>Tempe</miejscowość>
+  </College>
+  <College>
+    <id_college>104</id_college>
+    <stan>Oklahoma</stan>
+    <miejscowość>Dallas</miejscowość>
+  </College>
+</Colleges>
